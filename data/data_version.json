@@ -1,0 +1,19 @@
+{
+  "app_version": "V2.2-split-i18n-full",
+  "fault_code_version": "V2.15",
+  "unique_fault_code_count": 928,
+  "fault_record_count": 959,
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "i18n_coverage": {
+    "category": "59/59",
+    "name": "709/709",
+    "alarm_condition": "448/448",
+    "clear_condition": "175/175",
+    "config": "102/102",
+    "solution": "318/318"
+  },
+  "build_time": "2026-12-08 13:41:08"
+}
